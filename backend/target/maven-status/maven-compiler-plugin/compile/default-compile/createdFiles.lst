@@ -1,0 +1,4 @@
+com\taxibooking\dto\AuthResponse.class
+com\taxibooking\dto\BookingRequest.class
+com\taxibooking\config\JwtUtil.class
+com\taxibooking\dto\AuthResponse$UserInfo.class
